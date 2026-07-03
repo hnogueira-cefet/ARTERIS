@@ -1,0 +1,43 @@
+[
+  {
+    "timestamp": "2026-06-26T03:42:21.233992+00:00",
+    "fonte": "ANTT Tráfego",
+    "status": "ok",
+    "registros": 117529,
+    "observacoes": "Equipamentos/concessões: 16",
+    "fonte_url": "https://dados.antt.gov.br",
+    "fontes": [
+      "volume-sat",
+      "volume-radar"
+    ]
+  },
+  {
+    "timestamp": "2026-06-26T03:42:23.360455+00:00",
+    "fonte": "Dataset Consolidado",
+    "status": "ok",
+    "registros": 1040,
+    "observacoes": "Segmentos: 65, anos: 16, linhas: 1040",
+    "arquivo": "/Users/hnogueira/ARTERIS/dados_brutos/processados/br101_rj_segmentos_5km.parquet",
+    "completude_colunas": {
+      "trecho_id": 1.0,
+      "br": 1.0,
+      "km_inicio": 1.0,
+      "km_fim": 1.0,
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "acidentes": 1.0,
+      "mortos": 1.0,
+      "feridos_graves": 1.0,
+      "chuva_media": 0.4375,
+      "temperatura_media": 0.4375,
+      "vdm": 1.0,
+      "velocidade_media": 0.03173076923076923,
+      "tipo_pista": 1.0,
+      "faixas": 0.0,
+      "pontes": 1.0,
+      "tuneis": 1.0,
+      "ano": 1.0
+    },
+    "crs": "EPSG:4326 (WGS84)"
+  }
+]

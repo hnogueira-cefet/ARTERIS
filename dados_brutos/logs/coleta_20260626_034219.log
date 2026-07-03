@@ -1,0 +1,8 @@
+2026-06-26 00:42:19 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['antt', 'consolidar'] | anos=2010-2025 ===
+2026-06-26 00:42:19 | INFO | arteris_coleta | --- ANTT Tráfego ---
+2026-06-26 00:42:21 | INFO | arteris_coleta | Qualidade | fonte=ANTT Tráfego | status=ok | registros=117529 | Equipamentos/concessões: 16
+2026-06-26 00:42:21 | INFO | arteris_coleta | --- Consolidação ---
+2026-06-26 00:42:23 | INFO | arteris_coleta | Qualidade | fonte=Dataset Consolidado | status=ok | registros=1040 | Segmentos: 65, anos: 16, linhas: 1040
+2026-06-26 00:42:23 | INFO | arteris_coleta | Dataset consolidado salvo em /Users/hnogueira/ARTERIS/dados_brutos/processados/br101_rj_segmentos_5km.parquet (1040 linhas)
+2026-06-26 00:42:23 | INFO | arteris_coleta | Parquet final: /Users/hnogueira/ARTERIS/dados_brutos/processados/br101_rj_segmentos_5km.parquet
+2026-06-26 00:42:23 | INFO | arteris_coleta | === Coleta finalizada | log=/Users/hnogueira/ARTERIS/dados_brutos/logs/coleta_20260626_034219.log | qualidade=/Users/hnogueira/ARTERIS/dados_brutos/logs/coleta_20260626_034219_qualidade.json ===

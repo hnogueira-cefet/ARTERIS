@@ -1,0 +1,23 @@
+2026-06-26 00:24:13 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['osm', 'antt', 'dnit', 'prf', 'inmet', 'consolidar'] | anos=2023-2024 ===
+2026-06-26 00:24:13 | INFO | arteris_coleta | --- OpenStreetMap ---
+2026-06-26 00:24:23 | INFO | arteris_coleta | Qualidade | fonte=OpenStreetMap | status=ok | registros=1093 | Vias: 807, elementos: 286
+2026-06-26 00:24:23 | INFO | arteris_coleta | --- PRF Acidentes ---
+2026-06-26 00:24:23 | INFO | arteris_coleta | ZIP PRF já existe: acidentes_2023.zip
+2026-06-26 00:24:25 | INFO | arteris_coleta | PRF 2023: 874 registros no trecho
+2026-06-26 00:24:25 | INFO | arteris_coleta | ZIP PRF já existe: acidentes_2024.zip
+2026-06-26 00:24:26 | INFO | arteris_coleta | PRF 2024: 1056 registros no trecho
+2026-06-26 00:24:26 | INFO | arteris_coleta | Qualidade | fonte=PRF Acidentes | status=ok | registros=1930 | Anos coletados: 2023-2024. Falhas: nenhuma
+2026-06-26 00:24:26 | INFO | arteris_coleta | --- INMET Meteorologia ---
+2026-06-26 00:24:44 | ERROR | arteris_coleta | Coleta interrompida: arg must be a list, tuple, 1-d array, or Series
+Traceback (most recent call last):
+  File "/Users/hnogueira/ARTERIS/coletar_dados.py", line 67, in main
+    coletar_meteorologia(logger, corredor_pontos, args.ano_inicio, args.ano_fim)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/src/collectors/inmet_meteorologia.py", line 153, in coletar_meteorologia
+    df = _parse_dataframe(content)
+  File "/Users/hnogueira/ARTERIS/src/collectors/inmet_meteorologia.py", line 89, in _parse_dataframe
+    df[col] = pd.to_numeric(df[col], errors="coerce")
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/core/tools/numeric.py", line 212, in to_numeric
+    raise TypeError("arg must be a list, tuple, 1-d array, or Series")
+TypeError: arg must be a list, tuple, 1-d array, or Series

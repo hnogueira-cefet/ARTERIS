@@ -1,0 +1,87 @@
+[
+  {
+    "timestamp": "2026-06-26T03:33:56.556679+00:00",
+    "fonte": "OpenStreetMap",
+    "status": "ok",
+    "registros": 1093,
+    "observacoes": "Vias: 807, elementos: 286",
+    "fonte_url": "https://www.openstreetmap.org",
+    "api": "https://overpass-api.de/api/interpreter",
+    "crs": "EPSG:4326 (WGS84)"
+  },
+  {
+    "timestamp": "2026-06-26T03:36:12.096041+00:00",
+    "fonte": "PRF Acidentes",
+    "status": "ok",
+    "registros": 28145,
+    "observacoes": "Anos coletados: 2010-2025. Falhas: nenhuma",
+    "fonte_url": "https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf",
+    "anos_falha": [],
+    "registros_sem_coordenadas": 20195,
+    "municipios_unicos": 26
+  },
+  {
+    "timestamp": "2026-06-26T03:42:05.309133+00:00",
+    "fonte": "INMET Meteorologia",
+    "status": "ok",
+    "registros": 490944,
+    "observacoes": "Estações: 16. Raio: 30 km",
+    "fonte_url": "https://portal.inmet.gov.br/dadoshistoricos",
+    "anos_falha": [],
+    "estacoes": [
+      "2019/INMET_SE_RJ_A621_RIO DE JANEIRO - VILA MILITAR_01-01-2019_A_31-12-2019.CSV",
+      "2019/INMET_SE_RJ_A607_CAMPOS DOS GOYTACAZES_01-01-2019_A_31-12-2019.CSV",
+      "NITEROI",
+      "RIO DE JANEIRO - JACAREPAGUA",
+      "MACAE",
+      "RIO DE JANEIRO - VILA MILITAR",
+      "2019/INMET_SE_RJ_A667_SAQUAREMA - SAMPAIO CORREIA_01-01-2019_A_31-12-2019.CSV",
+      "SAQUAREMA - SAMPAIO CORREIA",
+      "SILVA JARDIM",
+      "2019/INMET_SE_RJ_A627_NITEROI_01-01-2019_A_31-12-2019.CSV",
+      "2019/INMET_SE_RJ_A636_RIO DE JANEIRO - JACAREPAGUA_01-01-2019_A_31-12-2019.CSV",
+      "CAMPOS DOS GOYTACAZES",
+      "RIO DE JANEIRO - FORTE DE COPACABANA",
+      "2019/INMET_SE_RJ_A608_MACAE_01-01-2019_A_31-12-2019.CSV",
+      "2019/INMET_SE_RJ_A652_RIO DE JANEIRO - FORTE DE COPACABANA_01-01-2019_A_31-12-2019.CSV",
+      "2019/INMET_SE_RJ_A659_SILVA JARDIM_01-01-2019_A_31-12-2019.CSV"
+    ]
+  },
+  {
+    "timestamp": "2026-06-26T03:42:06.023650+00:00",
+    "fonte": "DNIT SNV",
+    "status": "ok",
+    "registros": 62,
+    "observacoes": "Malha rodoviária federal filtrada BR-101/RJ",
+    "fonte_url": "https://servicos.dnit.gov.br/dadosabertos/",
+    "colunas": [
+      "br",
+      "uf",
+      "tipo_pista",
+      "desc_coinc",
+      "código",
+      "local_de_início",
+      "local_de_fim",
+      "km_inicial",
+      "km_final",
+      "extensao_km",
+      "superfície_federal",
+      "obras",
+      "federal_coincidente",
+      "administração",
+      "ato_legal",
+      "estadual_coincidente",
+      "superfície_est._coincidente",
+      "jurisdição",
+      "pavimento",
+      "unidade_local"
+    ]
+  },
+  {
+    "timestamp": "2026-06-26T03:42:08.442936+00:00",
+    "fonte": "ANTT Tráfego",
+    "status": "falha",
+    "registros": 0,
+    "observacoes": "(\"object of type <class 'str'> cannot be converted to int\", 'Conversion failed for column data with type object')"
+  }
+]

@@ -1,0 +1,91 @@
+2026-06-26 00:33:51 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['prf', 'inmet', 'dnit', 'osm', 'antt', 'consolidar'] | anos=2010-2025 ===
+2026-06-26 00:33:51 | INFO | arteris_coleta | --- OpenStreetMap ---
+2026-06-26 00:33:56 | INFO | arteris_coleta | Qualidade | fonte=OpenStreetMap | status=ok | registros=1093 | Vias: 807, elementos: 286
+2026-06-26 00:33:56 | INFO | arteris_coleta | --- PRF Acidentes ---
+2026-06-26 00:34:03 | INFO | arteris_coleta | PRF 2010: 3094 registros no trecho
+2026-06-26 00:34:10 | INFO | arteris_coleta | PRF 2011: 3668 registros no trecho
+2026-06-26 00:34:21 | INFO | arteris_coleta | PRF 2012: 3638 registros no trecho
+2026-06-26 00:34:33 | INFO | arteris_coleta | PRF 2013: 3523 registros no trecho
+2026-06-26 00:34:43 | INFO | arteris_coleta | PRF 2014: 3051 registros no trecho
+2026-06-26 00:34:52 | INFO | arteris_coleta | PRF 2015: 2014 registros no trecho
+2026-06-26 00:35:01 | INFO | arteris_coleta | PRF 2016: 1207 registros no trecho
+2026-06-26 00:35:10 | INFO | arteris_coleta | PRF 2017: 993 registros no trecho
+2026-06-26 00:35:20 | INFO | arteris_coleta | PRF 2018: 738 registros no trecho
+2026-06-26 00:35:31 | INFO | arteris_coleta | PRF 2019: 780 registros no trecho
+2026-06-26 00:35:38 | INFO | arteris_coleta | PRF 2020: 835 registros no trecho
+2026-06-26 00:35:46 | INFO | arteris_coleta | PRF 2021: 879 registros no trecho
+2026-06-26 00:35:57 | INFO | arteris_coleta | PRF 2022: 769 registros no trecho
+2026-06-26 00:35:57 | INFO | arteris_coleta | ZIP PRF já existe: acidentes_2023.zip
+2026-06-26 00:36:00 | INFO | arteris_coleta | PRF 2023: 874 registros no trecho
+2026-06-26 00:36:00 | INFO | arteris_coleta | ZIP PRF já existe: acidentes_2024.zip
+2026-06-26 00:36:02 | INFO | arteris_coleta | PRF 2024: 1056 registros no trecho
+2026-06-26 00:36:11 | INFO | arteris_coleta | PRF 2025: 1026 registros no trecho
+2026-06-26 00:36:12 | INFO | arteris_coleta | Qualidade | fonte=PRF Acidentes | status=ok | registros=28145 | Anos coletados: 2010-2025. Falhas: nenhuma
+2026-06-26 00:36:12 | INFO | arteris_coleta | --- INMET Meteorologia ---
+2026-06-26 00:37:09 | INFO | arteris_coleta | INMET 2010 processado (0 estações RJ no raio)
+2026-06-26 00:37:50 | INFO | arteris_coleta | INMET 2011 processado (0 estações RJ no raio)
+2026-06-26 00:38:10 | INFO | arteris_coleta | INMET 2012 processado (0 estações RJ no raio)
+2026-06-26 00:38:59 | INFO | arteris_coleta | INMET 2013 processado (0 estações RJ no raio)
+2026-06-26 00:39:14 | INFO | arteris_coleta | INMET 2014 processado (0 estações RJ no raio)
+2026-06-26 00:39:29 | INFO | arteris_coleta | INMET 2015 processado (0 estações RJ no raio)
+2026-06-26 00:39:46 | INFO | arteris_coleta | INMET 2016 processado (0 estações RJ no raio)
+2026-06-26 00:40:12 | INFO | arteris_coleta | INMET 2017 processado (0 estações RJ no raio)
+2026-06-26 00:40:30 | INFO | arteris_coleta | INMET 2018 processado (0 estações RJ no raio)
+2026-06-26 00:40:52 | INFO | arteris_coleta | INMET 2019 processado (8 estações RJ no raio)
+2026-06-26 00:41:12 | INFO | arteris_coleta | INMET 2020 processado (16 estações RJ no raio)
+2026-06-26 00:41:26 | INFO | arteris_coleta | INMET 2021 processado (16 estações RJ no raio)
+2026-06-26 00:41:44 | INFO | arteris_coleta | INMET 2022 processado (16 estações RJ no raio)
+2026-06-26 00:41:45 | INFO | arteris_coleta | INMET 2023 processado (16 estações RJ no raio)
+2026-06-26 00:41:46 | INFO | arteris_coleta | INMET 2024 processado (16 estações RJ no raio)
+2026-06-26 00:42:04 | INFO | arteris_coleta | INMET 2025 processado (16 estações RJ no raio)
+2026-06-26 00:42:05 | INFO | arteris_coleta | Qualidade | fonte=INMET Meteorologia | status=ok | registros=490944 | Estações: 16. Raio: 30 km
+2026-06-26 00:42:05 | INFO | arteris_coleta | --- DNIT Infraestrutura ---
+2026-06-26 00:42:06 | INFO | arteris_coleta | Qualidade | fonte=DNIT SNV | status=ok | registros=62 | Malha rodoviária federal filtrada BR-101/RJ
+2026-06-26 00:42:06 | INFO | arteris_coleta | --- ANTT Tráfego ---
+2026-06-26 00:42:08 | ERROR | arteris_coleta | ANTT: ("object of type <class 'str'> cannot be converted to int", 'Conversion failed for column data with type object')
+2026-06-26 00:42:08 | INFO | arteris_coleta | Qualidade | fonte=ANTT Tráfego | status=falha | registros=0 | ("object of type <class 'str'> cannot be converted to int", 'Conversion failed for column data with type object')
+2026-06-26 00:42:08 | ERROR | arteris_coleta | Coleta interrompida: ("object of type <class 'str'> cannot be converted to int", 'Conversion failed for column data with type object')
+Traceback (most recent call last):
+  File "/Users/hnogueira/ARTERIS/coletar_dados.py", line 75, in main
+    coletar_trafego(logger)
+    ~~~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/src/collectors/antt_trafego.py", line 116, in coletar_trafego
+    df_final.to_parquet(saida, index=False)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/core/frame.py", line 3135, in to_parquet
+    return to_parquet(
+        self,
+    ...<7 lines>...
+        **kwargs,
+    )
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/parquet.py", line 490, in to_parquet
+    impl.write(
+    ~~~~~~~~~~^
+        df,
+        ^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/parquet.py", line 191, in write
+    table = self.api.Table.from_pandas(df, **from_pandas_kwargs)
+  File "pyarrow/table.pxi", line 4768, in pyarrow.lib.Table.from_pandas
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pyarrow/pandas_compat.py", line 664, in dataframe_to_arrays
+    arrays[i] = maybe_fut.result()
+                ~~~~~~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.13/3.13.7/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.13/3.13.7/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/local/Cellar/python@3.13/3.13.7/Frameworks/Python.framework/Versions/3.13/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pyarrow/pandas_compat.py", line 639, in convert_column
+    raise e
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pyarrow/pandas_compat.py", line 633, in convert_column
+    result = pa.array(col, type=type_, from_pandas=True, safe=safe)
+  File "pyarrow/array.pxi", line 390, in pyarrow.lib.array
+  File "pyarrow/array.pxi", line 91, in pyarrow.lib._ndarray_to_array
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+pyarrow.lib.ArrowTypeError: ("object of type <class 'str'> cannot be converted to int", 'Conversion failed for column data with type object')

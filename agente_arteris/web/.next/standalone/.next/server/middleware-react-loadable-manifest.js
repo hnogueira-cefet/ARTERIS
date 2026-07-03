@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"app/mapa/page.tsx -> @/components/MapView":{"id":410,"files":["static/chunks/d0deef33.414f5e0355024f0b.js","static/chunks/410.a2f508e61957e979.js"]}}';

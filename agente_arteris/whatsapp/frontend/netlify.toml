@@ -1,0 +1,17 @@
+# Netlify — painel admin WhatsApp (Vite SPA)
+# Base directory no dashboard: agente_arteris/whatsapp/frontend
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# VITE_API_URL deve ser definida no Netlify UI (Environment variables)
+# Ex.: https://whatsapp-bridge-production.up.railway.app
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

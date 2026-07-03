@@ -1,0 +1,24 @@
+2026-06-26 00:43:39 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['inmet', 'consolidar'] | anos=2010-2025 ===
+2026-06-26 00:43:39 | INFO | arteris_coleta | --- INMET Meteorologia ---
+2026-06-26 00:43:41 | INFO | arteris_coleta | INMET 2010 processado (4 estações acumuladas no raio)
+2026-06-26 00:43:42 | INFO | arteris_coleta | INMET 2011 processado (4 estações acumuladas no raio)
+2026-06-26 00:43:43 | INFO | arteris_coleta | INMET 2012 processado (4 estações acumuladas no raio)
+2026-06-26 00:43:44 | INFO | arteris_coleta | INMET 2013 processado (4 estações acumuladas no raio)
+2026-06-26 00:43:45 | INFO | arteris_coleta | INMET 2014 processado (4 estações acumuladas no raio)
+2026-06-26 00:43:45 | INFO | arteris_coleta | INMET 2015 processado (6 estações acumuladas no raio)
+2026-06-26 00:43:46 | INFO | arteris_coleta | INMET 2016 processado (6 estações acumuladas no raio)
+2026-06-26 00:43:48 | INFO | arteris_coleta | INMET 2017 processado (7 estações acumuladas no raio)
+2026-06-26 00:43:49 | INFO | arteris_coleta | INMET 2018 processado (8 estações acumuladas no raio)
+2026-06-26 00:43:51 | INFO | arteris_coleta | INMET 2019 processado (16 estações acumuladas no raio)
+2026-06-26 00:43:52 | INFO | arteris_coleta | INMET 2020 processado (20 estações acumuladas no raio)
+2026-06-26 00:43:54 | INFO | arteris_coleta | INMET 2021 processado (20 estações acumuladas no raio)
+2026-06-26 00:43:55 | INFO | arteris_coleta | INMET 2022 processado (20 estações acumuladas no raio)
+2026-06-26 00:43:57 | INFO | arteris_coleta | INMET 2023 processado (20 estações acumuladas no raio)
+2026-06-26 00:43:58 | INFO | arteris_coleta | INMET 2024 processado (20 estações acumuladas no raio)
+2026-06-26 00:44:00 | INFO | arteris_coleta | INMET 2025 processado (20 estações acumuladas no raio)
+2026-06-26 00:44:01 | INFO | arteris_coleta | Qualidade | fonte=INMET Meteorologia | status=ok | registros=881376 | Estações: 20. Raio: 30 km
+2026-06-26 00:44:02 | INFO | arteris_coleta | --- Consolidação ---
+2026-06-26 00:44:03 | INFO | arteris_coleta | Qualidade | fonte=Dataset Consolidado | status=ok | registros=1040 | Segmentos: 65, anos: 16, linhas: 1040
+2026-06-26 00:44:03 | INFO | arteris_coleta | Dataset consolidado salvo em /Users/hnogueira/ARTERIS/dados_brutos/processados/br101_rj_segmentos_5km.parquet (1040 linhas)
+2026-06-26 00:44:03 | INFO | arteris_coleta | Parquet final: /Users/hnogueira/ARTERIS/dados_brutos/processados/br101_rj_segmentos_5km.parquet
+2026-06-26 00:44:03 | INFO | arteris_coleta | === Coleta finalizada | log=/Users/hnogueira/ARTERIS/dados_brutos/logs/coleta_20260626_034339.log | qualidade=/Users/hnogueira/ARTERIS/dados_brutos/logs/coleta_20260626_034339_qualidade.json ===

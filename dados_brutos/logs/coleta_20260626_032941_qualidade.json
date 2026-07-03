@@ -1,0 +1,73 @@
+[
+  {
+    "timestamp": "2026-06-26T03:29:42.134724+00:00",
+    "fonte": "DNIT SNV",
+    "status": "ok",
+    "registros": 62,
+    "observacoes": "Malha rodoviária federal filtrada BR-101/RJ",
+    "fonte_url": "https://servicos.dnit.gov.br/dadosabertos/",
+    "colunas": [
+      "br",
+      "uf",
+      "tipo_pista",
+      "desc_coinc",
+      "código",
+      "local_de_início",
+      "local_de_fim",
+      "km_inicial",
+      "km_final",
+      "extensao_km",
+      "superfície_federal",
+      "obras",
+      "federal_coincidente",
+      "administração",
+      "ato_legal",
+      "estadual_coincidente",
+      "superfície_est._coincidente",
+      "jurisdição",
+      "pavimento",
+      "unidade_local"
+    ]
+  },
+  {
+    "timestamp": "2026-06-26T03:29:51.370062+00:00",
+    "fonte": "ANTT Tráfego",
+    "status": "ok",
+    "registros": 117528,
+    "observacoes": "Equipamentos/concessões: 3",
+    "fonte_url": "https://dados.antt.gov.br",
+    "fontes": [
+      "volume-sat",
+      "volume-radar"
+    ]
+  },
+  {
+    "timestamp": "2026-06-26T03:30:02.289471+00:00",
+    "fonte": "Dataset Consolidado",
+    "status": "ok",
+    "registros": 1040,
+    "observacoes": "Segmentos: 65, anos: 16, linhas: 1040",
+    "arquivo": "/Users/hnogueira/ARTERIS/dados_brutos/processados/br101_rj_segmentos_5km.parquet",
+    "completude_colunas": {
+      "trecho_id": 1.0,
+      "br": 1.0,
+      "km_inicio": 1.0,
+      "km_fim": 1.0,
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "acidentes": 1.0,
+      "mortos": 1.0,
+      "feridos_graves": 1.0,
+      "chuva_media": 0.125,
+      "temperatura_media": 0.125,
+      "vdm": 1.0,
+      "velocidade_media": 0.010576923076923078,
+      "tipo_pista": 1.0,
+      "faixas": 0.0,
+      "pontes": 1.0,
+      "tuneis": 1.0,
+      "ano": 1.0
+    },
+    "crs": "EPSG:4326 (WGS84)"
+  }
+]

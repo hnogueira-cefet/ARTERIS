@@ -1,0 +1,21 @@
+2026-06-26 00:29:18 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['inmet', 'dnit', 'antt', 'consolidar'] | anos=2023-2024 ===
+2026-06-26 00:29:18 | INFO | arteris_coleta | --- INMET Meteorologia ---
+2026-06-26 00:29:22 | INFO | arteris_coleta | INMET 2023 processado (26 estações RJ no raio)
+2026-06-26 00:29:24 | INFO | arteris_coleta | INMET 2024 processado (26 estações RJ no raio)
+2026-06-26 00:29:25 | INFO | arteris_coleta | Qualidade | fonte=INMET Meteorologia | status=ok | registros=456144 | Estações: 26. Raio: 30 km
+2026-06-26 00:29:25 | INFO | arteris_coleta | --- DNIT Infraestrutura ---
+2026-06-26 00:29:25 | ERROR | arteris_coleta | DNIT: arg must be a list, tuple, 1-d array, or Series
+2026-06-26 00:29:25 | INFO | arteris_coleta | Qualidade | fonte=DNIT SNV | status=falha | registros=0 | arg must be a list, tuple, 1-d array, or Series
+2026-06-26 00:29:25 | ERROR | arteris_coleta | Coleta interrompida: arg must be a list, tuple, 1-d array, or Series
+Traceback (most recent call last):
+  File "/Users/hnogueira/ARTERIS/coletar_dados.py", line 71, in main
+    coletar_infraestrutura(logger)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/src/collectors/dnit_infraestrutura.py", line 90, in coletar_infraestrutura
+    df_filtrado = _filtrar_br101(df)
+  File "/Users/hnogueira/ARTERIS/src/collectors/dnit_infraestrutura.py", line 40, in _filtrar_br101
+    df["_br"] = pd.to_numeric(df[br_col], errors="coerce")
+                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/core/tools/numeric.py", line 212, in to_numeric
+    raise TypeError("arg must be a list, tuple, 1-d array, or Series")
+TypeError: arg must be a list, tuple, 1-d array, or Series

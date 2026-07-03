@@ -1,0 +1,11 @@
+# Railway — whatsapp-bridge
+# No dashboard: Root Directory = agente_arteris/whatsapp/backend
+# Variáveis: ver agente_arteris/DEPLOY.md (EVOLUTION_API_URL privada, ARTERIS_API_URL pública Render)
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10

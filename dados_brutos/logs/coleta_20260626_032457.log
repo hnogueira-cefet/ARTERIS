@@ -1,0 +1,65 @@
+2026-06-26 00:24:57 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['inmet', 'dnit', 'antt', 'consolidar'] | anos=2023-2024 ===
+2026-06-26 00:24:57 | INFO | arteris_coleta | --- INMET Meteorologia ---
+2026-06-26 00:25:00 | INFO | arteris_coleta | INMET 2023 processado (26 estações RJ no raio)
+2026-06-26 00:25:42 | INFO | arteris_coleta | INMET 2024 processado (26 estações RJ no raio)
+2026-06-26 00:25:43 | INFO | arteris_coleta | Qualidade | fonte=INMET Meteorologia | status=ok | registros=456144 | Estações: 26. Raio: 30 km
+2026-06-26 00:25:43 | INFO | arteris_coleta | --- DNIT Infraestrutura ---
+2026-06-26 00:25:44 | ERROR | arteris_coleta | DNIT: File is not a zip file
+2026-06-26 00:25:44 | INFO | arteris_coleta | Qualidade | fonte=DNIT SNV | status=falha | registros=0 | File is not a zip file
+2026-06-26 00:25:44 | ERROR | arteris_coleta | Coleta interrompida: File is not a zip file
+Traceback (most recent call last):
+  File "/Users/hnogueira/ARTERIS/coletar_dados.py", line 71, in main
+    coletar_infraestrutura(logger)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/src/collectors/dnit_infraestrutura.py", line 74, in coletar_infraestrutura
+    df = pd.read_excel(destino_xls, engine="openpyxl")
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/excel/_base.py", line 481, in read_excel
+    io = ExcelFile(
+        io,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/excel/_base.py", line 1621, in __init__
+    self._reader = self._engines[engine](
+                   ~~~~~~~~~~~~~~~~~~~~~^
+        self._io,
+        ^^^^^^^^^
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/excel/_openpyxl.py", line 560, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/excel/_base.py", line 554, in __init__
+    self.book = self.load_workbook(self.handles.handle, engine_kwargs)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/excel/_openpyxl.py", line 579, in load_workbook
+    return load_workbook(
+        filepath_or_buffer,
+        **(default_kwargs | engine_kwargs),
+    )
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/openpyxl/reader/excel.py", line 346, in load_workbook
+    reader = ExcelReader(filename, read_only, keep_vba,
+                         data_only, keep_links, rich_text)
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/openpyxl/reader/excel.py", line 123, in __init__
+    self.archive = _validate_archive(fn)
+                   ~~~~~~~~~~~~~~~~~^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/openpyxl/reader/excel.py", line 95, in _validate_archive
+    archive = ZipFile(filename, 'r')
+  File "/usr/local/Cellar/python@3.13/3.13.7/Frameworks/Python.framework/Versions/3.13/lib/python3.13/zipfile/__init__.py", line 1385, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/Cellar/python@3.13/3.13.7/Frameworks/Python.framework/Versions/3.13/lib/python3.13/zipfile/__init__.py", line 1452, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file

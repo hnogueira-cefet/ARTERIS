@@ -1,0 +1,28 @@
+# Blueprint Render — arteris-api (FastAPI)
+# Contexto Docker = raiz do repositório ARTERIS/ (pai de agente_arteris/)
+#
+# Uso: Render Dashboard → New → Blueprint → selecione este arquivo
+# (se o Blueprint não achar automaticamente, informe o path: agente_arteris/render.yaml)
+
+services:
+  - type: web
+    name: arteris-api
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./agente_arteris/Dockerfile.api
+    dockerContext: .
+    healthCheckPath: /docs
+    envVars:
+      # Render encaminha tráfego para $PORT (padrão 10000). A API escuta em 8001.
+      - key: PORT
+        value: "8001"
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      # Obrigatório no 1º deploy: Dashboard pede o valor (sync: false = secret manual).
+      - key: GROQ_API_KEY
+        sync: false
+      - key: XAI_API_KEY
+        sync: false
+      - key: OLLAMA_BASE_URL
+        sync: false

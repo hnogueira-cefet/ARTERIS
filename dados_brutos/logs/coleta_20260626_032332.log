@@ -1,0 +1,44 @@
+2026-06-26 00:23:32 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['osm', 'antt', 'dnit', 'prf'] | anos=2023-2024 ===
+2026-06-26 00:23:32 | INFO | arteris_coleta | --- OpenStreetMap ---
+2026-06-26 00:23:42 | INFO | arteris_coleta | Qualidade | fonte=OpenStreetMap | status=ok | registros=1093 | Vias: 807, elementos: 286
+2026-06-26 00:23:42 | INFO | arteris_coleta | --- PRF Acidentes ---
+2026-06-26 00:23:51 | INFO | arteris_coleta | PRF 2023: 874 registros no trecho
+2026-06-26 00:24:01 | INFO | arteris_coleta | PRF 2024: 1056 registros no trecho
+2026-06-26 00:24:01 | ERROR | arteris_coleta | Coleta interrompida: ("Expected bytes, got a 'float' object", 'Conversion failed for column latitude with type object')
+Traceback (most recent call last):
+  File "/Users/hnogueira/ARTERIS/coletar_dados.py", line 63, in main
+    coletar_acidentes(logger, args.ano_inicio, args.ano_fim)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/src/collectors/prf_acidentes.py", line 124, in coletar_acidentes
+    df_final.to_parquet(saida, index=False)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/core/frame.py", line 3135, in to_parquet
+    return to_parquet(
+        self,
+    ...<7 lines>...
+        **kwargs,
+    )
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/parquet.py", line 490, in to_parquet
+    impl.write(
+    ~~~~~~~~~~^
+        df,
+        ^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pandas/io/parquet.py", line 191, in write
+    table = self.api.Table.from_pandas(df, **from_pandas_kwargs)
+  File "pyarrow/table.pxi", line 4768, in pyarrow.lib.Table.from_pandas
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pyarrow/pandas_compat.py", line 651, in dataframe_to_arrays
+    arrays = [convert_column(c, f)
+              ~~~~~~~~~~~~~~^^^^^^
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pyarrow/pandas_compat.py", line 639, in convert_column
+    raise e
+  File "/Users/hnogueira/ARTERIS/.venv/lib/python3.13/site-packages/pyarrow/pandas_compat.py", line 633, in convert_column
+    result = pa.array(col, type=type_, from_pandas=True, safe=safe)
+  File "pyarrow/array.pxi", line 390, in pyarrow.lib.array
+  File "pyarrow/array.pxi", line 91, in pyarrow.lib._ndarray_to_array
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+pyarrow.lib.ArrowTypeError: ("Expected bytes, got a 'float' object", 'Conversion failed for column latitude with type object')

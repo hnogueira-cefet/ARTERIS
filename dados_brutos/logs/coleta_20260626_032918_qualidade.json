@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2026-06-26T03:29:25.261214+00:00",
+    "fonte": "INMET Meteorologia",
+    "status": "ok",
+    "registros": 456144,
+    "observacoes": "Estações: 26. Raio: 30 km",
+    "fonte_url": "https://portal.inmet.gov.br/dadoshistoricos",
+    "anos_falha": [],
+    "estacoes": [
+      "PICO DO COUTO",
+      "ANGRA DOS REIS",
+      "RESENDE",
+      "RIO DE JANEIRO - JACAREPAGUA",
+      "ARRAIAL DO CABO",
+      "TERESOPOLIS-PARQUE NACIONAL",
+      "CAMBUCI",
+      "NOVA FRIBURGO - SALINAS",
+      "SILVA JARDIM",
+      "SEROPEDICA-ECOLOGIA AGRICOLA",
+      "DUQUE DE CAXIAS - XEREM",
+      "SAQUAREMA - SAMPAIO CORREIA",
+      "NITEROI",
+      "MACAE",
+      "Paty do Alferes - Avelar",
+      "CAMPOS DOS GOYTACAZES",
+      "RIO DE JANEIRO - FORTE DE COPACABANA",
+      "SANTA MARIA MADALENA",
+      "VALENCA",
+      "PARATY",
+      "RIO DE JANEIRO-MARAMBAIA",
+      "TRES RIOS",
+      "RIO DE JANEIRO - VILA MILITAR",
+      "RIO CLARO",
+      "CAMPOS DOS GOYTACAZES - SAO TOME",
+      "CARMO"
+    ]
+  },
+  {
+    "timestamp": "2026-06-26T03:29:25.773727+00:00",
+    "fonte": "DNIT SNV",
+    "status": "falha",
+    "registros": 0,
+    "observacoes": "arg must be a list, tuple, 1-d array, or Series",
+    "fonte_url": "https://servicos.dnit.gov.br/dadosabertos/dataset/fb78d7a5-3883-4ce8-a29e-7bcc8cf1c8c7/resource/393c3c66-7db2-48e4-a2ea-8d59c303483a/download/snv_202407a.xls"
+  }
+]

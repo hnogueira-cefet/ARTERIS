@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/agente/page": "app/agente/page.js",
+  "/apresentacao/page": "app/apresentacao/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/mapa/page": "app/mapa/page.js",
+  "/page": "app/page.js",
+  "/esg/page": "app/esg/page.js",
+  "/riscos/page": "app/riscos/page.js",
+  "/simulador/page": "app/simulador/page.js"
+}

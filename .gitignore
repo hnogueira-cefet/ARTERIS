@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dados_brutos/**/brutos/
+dados_brutos/**/*.zip
+dados_brutos/**/*.xls
+agente_arteris/.env
+agente_arteris/whatsapp/.env
+agente_arteris/whatsapp/data/evolution_*/
+agente_arteris/whatsapp/**/node_modules/
+
+# raiz e subpastas
+.env
+node_modules/

@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-06-26T03:24:23.478848+00:00",
+    "fonte": "OpenStreetMap",
+    "status": "ok",
+    "registros": 1093,
+    "observacoes": "Vias: 807, elementos: 286",
+    "fonte_url": "https://www.openstreetmap.org",
+    "api": "https://overpass-api.de/api/interpreter",
+    "crs": "EPSG:4326 (WGS84)"
+  },
+  {
+    "timestamp": "2026-06-26T03:24:26.758382+00:00",
+    "fonte": "PRF Acidentes",
+    "status": "ok",
+    "registros": 1930,
+    "observacoes": "Anos coletados: 2023-2024. Falhas: nenhuma",
+    "fonte_url": "https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf",
+    "anos_falha": [],
+    "registros_sem_coordenadas": 0,
+    "municipios_unicos": 16
+  }
+]

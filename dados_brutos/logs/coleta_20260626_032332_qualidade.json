@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-06-26T03:23:42.550974+00:00",
+    "fonte": "OpenStreetMap",
+    "status": "ok",
+    "registros": 1093,
+    "observacoes": "Vias: 807, elementos: 286",
+    "fonte_url": "https://www.openstreetmap.org",
+    "api": "https://overpass-api.de/api/interpreter",
+    "crs": "EPSG:4326 (WGS84)"
+  }
+]

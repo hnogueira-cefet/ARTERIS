@@ -1,0 +1,11 @@
+2026-06-26 00:43:35 | INFO | arteris_coleta | === Início da coleta BR-101/RJ | fontes=['inmet', 'consolidar'] | anos=2010-2025 ===
+2026-06-26 00:43:35 | INFO | arteris_coleta | --- INMET Meteorologia ---
+2026-06-26 00:43:35 | ERROR | arteris_coleta | Coleta interrompida: name 'DIR_SAIDA' is not defined
+Traceback (most recent call last):
+  File "/Users/hnogueira/ARTERIS/coletar_dados.py", line 67, in main
+    coletar_meteorologia(logger, corredor_pontos, args.ano_inicio, args.ano_fim)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hnogueira/ARTERIS/src/collectors/inmet_meteorologia.py", line 157, in coletar_meteorologia
+    DIR_SAIDA.mkdir(parents=True, exist_ok=True)
+    ^^^^^^^^^
+NameError: name 'DIR_SAIDA' is not defined

@@ -1,0 +1,32 @@
+# MLflow tracking server
+tracking_uri: "http://localhost:5000"
+default_artifact_root: "./machine_learning/artifacts/mlruns"
+
+experiments:
+  acidentes:
+    name: "ssh-acidentes"
+    tags:
+      corredor: "BR101_RJ"
+      tipo: "regressao"
+  criticidade:
+    name: "ssh-criticidade"
+    tags:
+      corredor: "BR101_RJ"
+      tipo: "classificacao"
+  pavimento:
+    name: "ssh-pavimento"
+    tags:
+      corredor: "BR101_RJ"
+      tipo: "regressao"
+  iot:
+    name: "ssh-iot"
+    tags:
+      corredor: "BR101_RJ"
+      tipo: "multi_label"
+
+model_registry:
+  acidentes_count: "ssh-acidentes-count"
+  acidentes_severidade: "ssh-acidentes-severidade"
+  criticidade: "ssh-criticidade"
+  pavimento: "ssh-pavimento"
+  iot: "ssh-iot-recommendation"

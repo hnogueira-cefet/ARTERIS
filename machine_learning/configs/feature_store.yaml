@@ -1,0 +1,36 @@
+project: ssh
+registry: data
+provider: local
+
+entities:
+  trecho_rodoviario:
+    join_keys:
+      - trecho_id
+    features:
+      - acidentes_12m
+      - mortos_12m
+      - taxa_acidentes_por_vdm
+      - chuva_media_30d
+      - vdm_atual
+      - velocidade_media
+      - qtd_pontes
+      - qtd_tuneis
+      - tipo_pista
+      - indice_degradacao
+      - score_criticidade
+
+feature_views:
+  trecho_features:
+    entities:
+      - trecho_rodoviario
+    ttl: 86400
+    source: dados_brutos/processados/br101_rj_segmentos_5km.parquet
+    schema:
+      acidentes_12m: int64
+      mortos_12m: int64
+      taxa_acidentes_por_vdm: float64
+      chuva_media_30d: float64
+      vdm_atual: float64
+      qtd_pontes: int64
+      qtd_tuneis: int64
+      score_criticidade: float64
