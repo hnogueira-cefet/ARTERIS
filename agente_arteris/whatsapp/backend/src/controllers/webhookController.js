@@ -58,12 +58,12 @@ async function handleEvolutionWebhook(req, res) {
     });
 
     try {
-      for (const chunk of result.chunks) {
-        await evolutionService.sendText(parsed.phone, chunk);
-      }
+      const totalChars = result.text?.length || 0;
       logger.info(
-        `Resposta enviada para ${contactLabel} (${result.chunks.length} parte(s), via ${result.provider}).`,
+        `Resposta gerada: ${totalChars} chars → ${result.chunks.length} parte(s) (via ${result.provider}).`,
       );
+      await evolutionService.sendTextChunks(parsed, result.chunks);
+      logger.info(`Resposta enviada para ${contactLabel} (${result.chunks.length} parte(s)).`);
     } catch (err) {
       logger.error('Falha ao enviar resposta pelo WhatsApp:', err.message);
     }

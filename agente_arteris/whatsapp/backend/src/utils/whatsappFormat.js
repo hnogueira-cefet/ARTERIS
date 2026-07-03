@@ -30,10 +30,14 @@ function formatForWhatsApp(text) {
   return t.trim();
 }
 
+/** Limite seguro por parte (Evolution/iOS LID falha com blocos grandes). */
+const DEFAULT_CHUNK_MAX_LEN = parseInt(process.env.WHATSAPP_CHUNK_MAX_LEN || '1200', 10);
+
 /**
- * Divide mensagens longas respeitando parágrafos (limite WhatsApp ~4096).
+ * Divide mensagens longas respeitando parágrafos.
+ * WhatsApp aceita ~4096, mas Evolution entrega mal acima de ~1200–1500 em contatos @lid.
  */
-function splitWhatsAppMessages(text, maxLen = 4000) {
+function splitWhatsAppMessages(text, maxLen = DEFAULT_CHUNK_MAX_LEN) {
   if (!text || text.length <= maxLen) return [text || ''];
 
   const chunks = [];
@@ -67,4 +71,8 @@ function splitWhatsAppMessages(text, maxLen = 4000) {
   return chunks.filter(Boolean);
 }
 
-module.exports = { formatForWhatsApp, splitWhatsAppMessages };
+module.exports = {
+  formatForWhatsApp,
+  splitWhatsAppMessages,
+  DEFAULT_CHUNK_MAX_LEN,
+};

@@ -168,9 +168,10 @@ O arquivo `agente_arteris/render.yaml` declara o serviço. Ao criar o Blueprint,
 ### 2.2 evolution-api
 
 - [ ] **New Service** → Deploy from Docker image: `evoapicloud/evolution-api:v2.3.7`
-- [ ] Variables: tabela acima (`DATABASE_CONNECTION_URI` = URL do Postgres Railway)
-- [ ] **Volume** 0,5 GB → mount `/evolution/instances`
-- [ ] **Volume** 0,5 GB → mount `/evolution/store` (ou mesmo volume se Railway permitir subpastas)
+- [ ] **Networking:** gere domínio público antes das variáveis
+- [ ] Variables: tabela acima + **`PORT=8080`**, **`SERVER_URL=https://SEU-DOMINIO.up.railway.app`**, `DATABASE_CONNECTION_URI=${{Postgres.DATABASE_URL}}`
+- [ ] Colar bloco completo em [`whatsapp/RAILWAY_PASTE.md`](whatsapp/RAILWAY_PASTE.md)
+- [ ] **Volume** 0,5 GB → mount `/evolution` (cobre `instances` + `store`)
 - [ ] Desative **Serverless** / mantenha réplicas mínimas 1 (processo contínuo)
 - [ ] Networking: anote hostname privado (ex.: `evolution-api.railway.internal`)
 
